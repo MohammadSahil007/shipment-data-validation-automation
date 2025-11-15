@@ -1,0 +1,7 @@
+shipment_id,date,origin,destination,status,delivery_time,weight
+SHP001,2025-01-12,Mumbai,Pune,Delivered,2025-01-12 17:22,12
+SHP002,2025-01-12,Mumbai,Delhi,In Transit,,21
+SHP003,2025-01-12,Pune,Chennai,Delivered,2025-01-13 09:10,18
+SHP003,2025-01-12,Pune,Chennai,Delivered,2025-01-13 09:10,18
+SHP004,2025-01-12,Delhi,Mumbai,Pending,,10
+SHP005,2025-01-12,Mumbai,Pune,Delivered,,9
